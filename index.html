@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>button press 2</title>
+  <style>
+  *{color:white;text-align:center;position:relative;margin:-1px}
+  body{background:#222}
+  b{text-shadow:0px 0px 5px}
+  div{width:225px;height:130px;border:3px solid #ABABAB;box-shadow:0px 0px 20px 2px #888;background:#111;transform:translate(65px,35px)}
+  #mainButton{background:orange;width:150px;height:150px;border:10px solid;border-radius:50%;box-shadow:0px 0px 144px 2px orange;transform:translateY(15px);transition:0.5s}
+  #mainButton:hover{background:yellow;box-shadow:0px 0px 120px 2px yellow;transform:translateY(15px) scale(1.07875)}
+  #mainButton:active{background:orange;box-shadow:0px 0px 144px 2px orange;transform:translateY(15px) scale(0.875)}
+  button{background:green;width:75px;height:37.5px;border:3px solid #888;box-shadow:0px 0px 25px 2px #333;transition:0.5s}
+  button:hover{border:3px solid;box-shadow:0px 0px 25px 2px;transform:scale(1,1)}
+  button:active{border:3px solid #13FF00;box-shadow:0px 0px 25px 2px #13FF00;transform:scale(0.875)}
+  #shop{margin:50px;opacity:0.8}
+  .h1{font-size:1.75em}
+  #LM{margin:-40px}
+  .light{opacity:0.6}
+  </style>
+</head>
+<body>
+  <!-- === | === main === | === -->
+  <span class="h1">Clicks: </span><span class="h1"><b id="count">0</b></span><br>
+  <button id="mainButton">PRESS</button><br>
+  <!-- === | === shop === | === -->
+  <h1 id="shop"><b>SHOP</b></h1>
+  <h3 id="LM"><em class="light">buy items in the shop for <b>clicks </b> currency <br><h2>UPGRADES</h2></em></h3><br>
+  <div>
+    <h1>CLICKER</h1>
+    <h3>+1 click per second</h3>
+    <h3>cost: <span id="clickercost">15</span> clicks</h3>
+    <button id="buyButton1"><b>BUY</b></button>
+    <h4>owned: <span id="clickers">0</span></h4>
+  </div><br>
+  <div>
+    <h1>GLOVE</h1>
+    <h3>+1 click per press</h3>
+    <h3>cost: <span id="glovecost">25</span> clicks</h3>
+    <button id="buyButton2"><b>BUY</b></button>
+    <h4>owned: <span id="gloves">0</span></h4>
+  </div><br>
+  <div>
+    <h1>CURSOR</h1>
+    <h4>+5 clicks per second (as burst)</h4>
+    <h3>cost: <span id="cursorcost">75</span> clicks</h3>
+    <button id="buyButton3"><b>BUY</b></button>
+    <h4>owned: <span id="cursors">0</span></h4>
+  </div><br>
+  <div>
+    <h1>FROST</h1>
+    <h3>+5 clicks per second</h3>
+    <h3>cost: <span id="frostcost">125</span> clicks</h3>
+    <button id="buyButton5"><b>BUY</b></button>
+    <h4>owned: <span id="frost">0</span></h4>
+  </div><br>
+  <div>
+    <h1>HAND</h1>
+    <h3>+5 clicks per press</h3>
+    <h3>cost: <span id="handcost">125</span> clicks</h3>
+    <button id="buyButton4"><b>BUY</b></button>
+    <h4>owned: <span id="hands">0</span></h4>
+  </div><br>
+  <div>
+    <h1>FINGER</h1>
+    <h3>+10 clicks per second</h3>
+    <h3>cost: <span id="fingercost">250</span> clicks</h3>
+    <button id="buyButton6"><b>BUY</b></button>
+    <h4>owned: <span id="fingers">0</span></h4>
+  </div><br>
+  <div>
+    <h1>CENSOR</h1>
+    <h3>+10 clicks per press</h3>
+    <h3>cost: <span id="censorcost">500</span> clicks</h3>
+    <button id="buyButton7"><b>BUY</b></button>
+    <h4>owned: <span id="censors">0</span></h4>
+  </div><br>
+  <div>
+    <h1>CARPET</h1>
+    <h3>+25 clicks per seconds</h3>
+    <h3>cost: <span id="carpetcost">750</span> clicks</h3>
+    <button id="buyButton8"><b>BUY</b></button>
+    <h4>owned: <span id="carpets">0</span></h4>
+  </div><br>
+  <div>
+    <h1>TOUCH PAD</h1>
+    <h3>+25 clicks per press</h3>
+    <h3>cost: <span id="touchpadcost">1250</span> clicks</h3>
+    <button id="buyButton9"><b>BUY</b></button>
+    <h4>owned: <span id="touchpads">0</span></h4>
+  </div><br>
+  <div>
+    <h1>PULSING PAD</h1>
+    <h3>+50 clicks per second</h3>
+    <h3>cost: <span id="pulsingpadcost">1750</span> clicks</h3>
+    <button id="buyButton10"><b>BUY</b></button>
+    <h4>owned: <span id="pulsingpads">0</span></h4>
+  </div><br>
+  <div>
+    <h1>PULSE PAD</h1>
+    <h3>+50 clicks per press</h3>
+    <h3>cost: <span id="pulsepadcost">2500</span> clicks</h3>
+    <button id="buyButton11"><b>BUY</b></button>
+    <h4>owned: <span id="pulsepads">0</span></h4>
+  </div><br>
+  <script>
+   // var
+  // main
+  var count = 0;
+  const itemcap = 100;
+  const counts = document.getElementById("count");
+  // clicker
+  let clickers = 0;
+  var clickercost = 15;
+  const clickercostcap = 1500;
+  // glove
+  let gloves = 0;
+  var glovecost = 25;
+  const glovecostcap = 2500;
+  // cursor
+  let cursors = 0;
+  var cursorcost = 75;
+  const cursorcostcap = 7500;
+  // hand
+  let hands = 0;
+  var handcost = 125;
+  const handcostcap = 12500;
+  // frost
+  let frost = 0;
+  var frostcost = 125;
+  const frostcostcap = 12500;
+  // finger
+  let fingers = 0;
+  var fingercost = 250;
+  const fingercostcap = 20000;
+  // censor
+  let censors = 0;
+  var censorcost = 500;
+  const censorcostcap = 50000;
+  // carpet
+  let carpets = 0;
+  var carpetcost = 750;
+  const carpetcostcap = 75000;
+  // touch pad
+  let touchpads = 0;
+  var touchpadcost = 1250;
+  const touchpadcostcap = 125000;
+  // pulsing pad
+  let pulsingpads = 0;
+  var pulsingpadcost = 1750;
+  const pulsingpadcostcap = 175000;
+  // pulse pad
+  let pulsepads = 0;
+  var pulsepadcost = 2500;
+  const pulsepadcostcap = 250000;
+
+  function wait(seconds) {
+    return new Promise(resolve => setTimeout(resolve, seconds * 1000));
+  }
+
+  // main
+  counts.textContent = count;
+  document.getElementById("mainButton").onclick = function() {
+    count++;
+    count += gloves; // glove brain
+    count += hands * 5; // hand brain
+    count += censors * 10; // censor brain
+    count += touchpads * 25; // touch pad brain
+    count += pulsepads * 50; // pulse pad brain
+    counts.textContent = count;
+  };
+
+  // clicker code
+  document.getElementById("buyButton1").onclick = function() {
+    if (clickers >= itemcap) {
+      alert("max clickers reached!");
+      return;
+    }
+    if (count >= clickercost) {
+      count -= clickercost;
+      clickers++;
+      clickercost = Math.round(clickercost * 1.25);
+
+      // clicker cost cap
+      if (clickercost >= clickercostcap) {
+        clickercost = clickercostcap;
+      }
+
+      counts.textContent = count;
+      document.getElementById("clickers").textContent = clickers;
+      document.getElementById("clickercost").textContent = clickercost;
+    } else {
+      alert("not enough clicks!");
+    }
+  };
+
+  // clickers brain
+  async function clickerLoop() {
+    while (true) {
+      count += clickers;
+      counts.textContent = count;
+      await wait(1);
+    }
+  }
+
+  clickerLoop();
+
+  // glove code
+  document.getElementById("buyButton2").onclick = function() {
+    if (gloves >= itemcap) {
+      alert("max gloves reached!");
+      return;
+    }
+
+    if (count >= glovecost) {
+      count -= glovecost;
+      gloves++;
+      glovecost = Math.round(glovecost * 1.25);
+
+      // glove cost cap
+      if (glovecost >= glovecostcap) {
+        glovecost = glovecostcap;
+      }
+
+      counts.textContent = count;
+      document.getElementById("gloves").textContent = gloves;
+      document.getElementById("glovecost").textContent = glovecost;
+    } else {
+      alert("not enough clicks!");
+    }
+  };
+
+  // cursor code
+  document.getElementById("buyButton3").onclick = function() {
+    if (cursors >= itemcap) {
+      alert("max cursors reached!");
+      return;
+    }
+
+    if (count >= cursorcost) {
+      count -= cursorcost;
+      cursors++;
+      cursorcost = Math.round(cursorcost * 1.15);
+
+      // cursor cost cap
+      if (cursorcost >= cursorcostcap) {
+        cursorcost = cursorcostcap;
+      }
+
+      counts.textContent = count;
+      document.getElementById("cursorcost").textContent = cursorcost;
+      document.getElementById("cursors").textContent = cursors;
+    } else {
+      alert("not enough clicks!");
+    }
+  };
+
+  // cursor brain
+  async function cursorLoop() {
+    while (true) {
+      for (let i = 0; i < 5; i++) {
+        count += cursors;
+        counts.textContent = count;
+        await wait(0.2);
+      }; 
+      await wait(1.8);
+    };
+  };
+
+  cursorLoop();
+
+  // hand code
+  document.getElementById("buyButton4").onclick = function() {
+    if (hands >= itemcap) {
+      alert("max hands reached!");
+      return;
+    }
+
+    if (count >= handcost) {
+      count -= handcost;
+      hands++;
+      handcost = Math.round(handcost * 1.25);
+
+      // hand cost cap
+      if (handcost >= handcostcap) {
+        handcost = handcostcap;
+      }
+
+      counts.textContent = count;
+      document.getElementById("handcost").textContent = handcost;
+      document.getElementById("hands").textContent = hands;
+    } else {
+      alert("not enough clicks!");
+    }
+  };
+
+  // frost code
+  document.getElementById("buyButton5").onclick = function() {
+    if (frost >= itemcap) {
+      alert("max frost reached!");
+      return;
+    }
+
+    if (count >= frostcost) {
+      count -= frostcost;
+      frost++;
+      frostcost = Math.round(frostcost * 1.25);
+
+      // frost cost cap
+      if (frostcost >= frostcostcap) {
+        frostcost = frostcostcap;
+      }
+
+      counts.textContent = count;
+      document.getElementById("frost").textContent = frost;
+      document.getElementById("frostcost").textContent = frostcost;
+    } else {
+      alert("not enough clicks!");
+    }
+  };
+
+  // frost brain
+  async function frostloop() {
+    while (true) {
+      count += frost * 5;
+      counts.textContent = count;
+      await wait(1);
+    };
+  };
+
+  frostloop();
+  
+  document.getElementById("buyButton6").onclick = function() {
+    if (fingers >= itemcap) {
+      alert("max fingers reached!");
+      return;
+    };
+    
+    if (count >= fingercost) {
+      count -= fingercost;
+      fingers++
+      fingercost = Math.round(fingercost * 1.2);
+    
+      if (fingercost >= fingercostcap) {
+        fingercost = fingercostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("fingers").textContent = fingers;
+      document.getElementById("fingercost").textContent = fingercost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+  
+  async function fingerloop() {
+    while (true) {
+      count += fingers * 10;
+      counts.textContent = count;
+      await wait(1);
+    };
+  };
+  
+  fingerloop();
+  
+  document.getElementById("buyButton7").onclick = function() {
+    if (censors >= itemcap) {
+      alert("max censors reached!");
+      return;
+    };
+    
+    if (count >= censorcost) {
+      count -= censorcost;
+      censors++
+      censorcost = Math.round(censorcost * 1.25)
+      
+      if (censorcost >= censorcostcap) {
+        censorcost = censorcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("censors").textContent = censors;
+      document.getElementById("censorcost").textContent = censorcost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+  
+  document.getElementById("buyButton8").onclick = function() {
+    if (carpets >= itemcap) {
+      alert("max carpets reached!");
+      return;
+    };
+    
+    if (count >= carpetcost) {
+      count -= carpetcost;
+      carpets++
+      carpetcost = Math.round(carpetcost * 1.25);
+      
+      if (carpetcost >= carpetcostcap) {
+        carpetcost = carpetcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("carpets").textContent = carpets;
+      document.getElementById("carpetcost").textContent = carpetcost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+  
+  async function carpetloop() {
+    while (true) {
+      count += carpets * 25;
+      counts.textContent = count;
+      await wait(1);
+    };
+  };
+  
+  carpetloop();
+  
+  document.getElementById("buyButton9").onclick = function() {
+    if (touchpads >= itemcap) {
+      alert("max touch pads reached!");
+      return;
+    };
+    
+    if (count >= touchpadcost) {
+      count -= touchpadcost;
+      touchpads++
+      touchpadcost = Math.round(touchpadcost * 1.2);
+      
+      if (touchpadcost >= touchpadcostcap) {
+        touchpadcost = touchpadcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("touchpads").textContent = touchpads;
+      document.getElementById("touchpadcost").textContent = touchpadcost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+  
+  document.getElementById("buyButton10").onclick = function() {
+    if (pulsingpads >= itemcap) {
+      alert("max pulse pads reached!");
+      return;
+    };
+    
+    if (count >= pulsingpadcost) {
+      count -= pulsingpadcost;
+      pulsingpads++
+      pulsingpadcost = Math.round(pulsingpadcost * 1.25);
+      
+      if (pulsingpadcost >= pulsingpadcostcap) {
+        pulsingpadcost = pulsingpadcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("pulsingpads").textContent = pulsingpads;
+      document.getElementById("pulsingpadcost").textContent = pulsingpadcost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+  
+  async function pulsingpadloop() {
+    while (true) {
+      count += pulsingpads * 50;
+      counts.textContent = count;
+      await wait(1);
+    };
+  };
+  
+  pulsingpadloop();
+  
+  document.getElementById("buyButton11").onclick = function() {
+    if (pulsepads >= itemcap) {
+      alert("max pulse pads reached!");
+      return;
+    };
+    
+    if (count >= pulsepadcost) {
+      count -= pulsepadcost;
+      pulsepads++
+      pulsepadcost = Math.round(pulsepadcost * 1.175);
+      
+      if (pulsepadcost >= pulsepadcostcap) {
+        pulsepadcost = pulsepadcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("pulsepads").textContent = pulsepads;
+      document.getElementById("pulsepadcost").textContent = pulsepadcost;
+    } else {
+      alert("not enough clicks!");
+    }
+  };
+  </script>
+</body>
+</html>
