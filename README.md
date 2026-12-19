@@ -62,3 +62,11 @@
 
 ### V1.1.0.2
 - Fixed a bug where you can buy the censor pad+ with 125000 instead of 275000.
+
+### V1.1.0.3
+- Fixed a bug where the lazer point upgrades gives you 6 more clicks than needed.
+- Made the energy pad give 2 times less clicks but 2 times faster clicks (basically the same as before).
+
+### V1.1.1.3
+- Added linear gradients to all buttons.
+- Split the game into HTML, CSS, and JS as separate files.
