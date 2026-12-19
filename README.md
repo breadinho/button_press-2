@@ -59,3 +59,6 @@
 ### V1.1.0.1
 - Fixed a bug where you can't buy anything.
 - Added more to the README.
+
+### V1.1.0.2
+- Fixed a bug where you can buy the censor pad+ with 125000 instead of 275000.
