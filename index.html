@@ -11,7 +11,7 @@
   #mainButton:hover{background:yellow;box-shadow:0px 0px 120px 2px yellow;transform:translateY(15px) scale(1.07875)}
   #mainButton:active{background:orange;box-shadow:0px 0px 144px 2px orange;transform:translateY(15px) scale(0.875)}
   button{background:green;width:75px;height:37.5px;border:3px solid #888;box-shadow:0px 0px 25px 2px #333;transition:0.5s}
-  button:hover{border:3px solid;box-shadow:0px 0px 25px 2px;transform:scale(1,1)}
+  button:hover{border:3px solid;box-shadow:0px 0px 25px 2px;transform:scale(1.1)}
   button:active{border:3px solid #13FF00;box-shadow:0px 0px 25px 2px #13FF00;transform:scale(0.875)}
   #shop{margin:50px;opacity:0.8}
   .h1{font-size:1.75em}
@@ -36,14 +36,14 @@
   <div>
     <h1>GLOVE</h1>
     <h3>+1 click per press</h3>
-    <h3>cost: <span id="glovecost">25</span> clicks</h3>
+    <h3>cost: <span id="glovecost">40</span> clicks</h3>
     <button id="buyButton2"><b>BUY</b></button>
     <h4>owned: <span id="gloves">0</span></h4>
   </div><br>
   <div>
     <h1>CURSOR</h1>
     <h4>+5 clicks per second (as burst)</h4>
-    <h3>cost: <span id="cursorcost">75</span> clicks</h3>
+    <h3>cost: <span id="cursorcost">80</span> clicks</h3>
     <button id="buyButton3"><b>BUY</b></button>
     <h4>owned: <span id="cursors">0</span></h4>
   </div><br>
@@ -57,7 +57,7 @@
   <div>
     <h1>HAND</h1>
     <h3>+5 clicks per press</h3>
-    <h3>cost: <span id="handcost">125</span> clicks</h3>
+    <h3>cost: <span id="handcost">175</span> clicks</h3>
     <button id="buyButton4"><b>BUY</b></button>
     <h4>owned: <span id="hands">0</span></h4>
   </div><br>
@@ -71,37 +71,65 @@
   <div>
     <h1>CENSOR</h1>
     <h3>+10 clicks per press</h3>
-    <h3>cost: <span id="censorcost">500</span> clicks</h3>
+    <h3>cost: <span id="censorcost">750</span> clicks</h3>
     <button id="buyButton7"><b>BUY</b></button>
     <h4>owned: <span id="censors">0</span></h4>
   </div><br>
   <div>
     <h1>CARPET</h1>
     <h3>+25 clicks per seconds</h3>
-    <h3>cost: <span id="carpetcost">750</span> clicks</h3>
+    <h3>cost: <span id="carpetcost">1500</span> clicks</h3>
     <button id="buyButton8"><b>BUY</b></button>
     <h4>owned: <span id="carpets">0</span></h4>
   </div><br>
   <div>
     <h1>TOUCH PAD</h1>
     <h3>+25 clicks per press</h3>
-    <h3>cost: <span id="touchpadcost">1250</span> clicks</h3>
+    <h3>cost: <span id="touchpadcost">3750</span> clicks</h3>
     <button id="buyButton9"><b>BUY</b></button>
     <h4>owned: <span id="touchpads">0</span></h4>
   </div><br>
   <div>
     <h1>PULSING PAD</h1>
     <h3>+50 clicks per second</h3>
-    <h3>cost: <span id="pulsingpadcost">1750</span> clicks</h3>
+    <h3>cost: <span id="pulsingpadcost">7500</span> clicks</h3>
     <button id="buyButton10"><b>BUY</b></button>
     <h4>owned: <span id="pulsingpads">0</span></h4>
   </div><br>
   <div>
     <h1>PULSE PAD</h1>
     <h3>+50 clicks per press</h3>
-    <h3>cost: <span id="pulsepadcost">2500</span> clicks</h3>
+    <h3>cost: <span id="pulsepadcost">20000</span> clicks</h3>
     <button id="buyButton11"><b>BUY</b></button>
     <h4>owned: <span id="pulsepads">0</span></h4>
+  </div><br>
+  <div>
+    <h1>LAZER POINT</h1>
+    <h4>+100 clicks per second (as burst)</h4>
+    <h3>cost: <span id="lazerpointcost">35000</span> clicks</h3>
+    <button id="buyButton12"><b>BUY</b></button>
+    <h4>owned: <span id="lazerpoints">0</span></h4>
+  </div><br>
+  <div>
+    <h1>FORCE PAD</h1>
+    <h4>+100 clicks per press</h4>
+    <h3>cost: <span id="forcepadcost">75000</span> clicks</h3>
+    <button id="buyButton13"><b>BUY</b></button>
+    <h4>owned: <span id="forcepads">0</span></h4>
+  </div><br>
+  <div>
+    <h1>ENERGY PAD</h1>
+    <h4>+250 clicks per second</h4>
+    <h3>cost: <span id="energypadcost">125000</span> clicks</h3>
+    <button id="buyButton14"><b>BUY</b></button>
+    <h4>owned: <span id="energypads">0</span></h4>
+  </div><br>
+  <div>
+    <h1>CENSOR PAD+</h1>
+    <h4>+250 clicks per press</h4>
+    <h3>cost: <span id="censorpadppcost">275000</span> clicks</h3>
+    <button id="buyButton15"><b>BUY</b></button>
+    <h4>owned: <span id="censorpadpps">0</span></h4>
   </div><br>
   <script>
    // var
@@ -115,15 +143,15 @@
   const clickercostcap = 1500;
   // glove
   let gloves = 0;
-  var glovecost = 25;
-  const glovecostcap = 2500;
+  var glovecost = 40;
+  const glovecostcap = 4000;
   // cursor
   let cursors = 0;
-  var cursorcost = 75;
-  const cursorcostcap = 7500;
+  var cursorcost = 80;
+  const cursorcostcap = 8000;
   // hand
   let hands = 0;
-  var handcost = 125;
+  var handcost = 175;
   const handcostcap = 12500;
   // frost
   let frost = 0;
@@ -132,27 +160,44 @@
   // finger
   let fingers = 0;
   var fingercost = 250;
-  const fingercostcap = 20000;
+  const fingercostcap = 25000;
   // censor
   let censors = 0;
-  var censorcost = 500;
-  const censorcostcap = 50000;
+  var censorcost = 750;
+  const censorcostcap = 75000;
   // carpet
   let carpets = 0;
-  var carpetcost = 750;
-  const carpetcostcap = 75000;
+  var carpetcost = 1500;
+  const carpetcostcap = 150000;
   // touch pad
   let touchpads = 0;
-  var touchpadcost = 1250;
-  const touchpadcostcap = 125000;
+  var touchpadcost = 3750;
+  const touchpadcostcap = 375000;
   // pulsing pad
   let pulsingpads = 0;
-  var pulsingpadcost = 1750;
-  const pulsingpadcostcap = 175000;
+  var pulsingpadcost = 7500;
+  const pulsingpadcostcap = 750000;
   // pulse pad
   let pulsepads = 0;
-  var pulsepadcost = 2500;
-  const pulsepadcostcap = 250000;
+  var pulsepadcost = 20000;
+  const pulsepadcostcap = 2000000;
+  // lazer point
+  let lazerpoints = 0;
+  var lazerpointcost = 35000;
+  const lazerpointcostcap = 3500000;
+  // force pad
+  let forcepads = 0;
+  var forcepadcost = 75000;
+  const forcepadcostcap = 7500000;
+  // energy pad
+  let energypads = 0;
+  var energypadcost = 125000;
+  const energypadcostcap = 12500000;
+  // sensor pad++
+  let censorpadpps = 0;
+  var censorpadppcost = 275000;
+  const censorpadppcostcap = 27500000;
+  
 
   function wait(seconds) {
     return new Promise(resolve => setTimeout(resolve, seconds * 1000));
@@ -167,6 +212,8 @@
     count += censors * 10; // censor brain
     count += touchpads * 25; // touch pad brain
     count += pulsepads * 50; // pulse pad brain
+    count += forcepads * 100; // force pad brain
+    count += censorpadpps * 250; // censor pad++ brain
     counts.textContent = count;
   };
 
@@ -182,7 +229,7 @@
       clickercost = Math.round(clickercost * 1.25);
 
       // clicker cost cap
-      if (clickercost >= clickercostcap) {
+      if (clickercost > clickercostcap) {
         clickercost = clickercostcap;
       }
 
@@ -218,7 +265,7 @@
       glovecost = Math.round(glovecost * 1.25);
 
       // glove cost cap
-      if (glovecost >= glovecostcap) {
+      if (glovecost > glovecostcap) {
         glovecost = glovecostcap;
       }
 
@@ -243,7 +290,7 @@
       cursorcost = Math.round(cursorcost * 1.15);
 
       // cursor cost cap
-      if (cursorcost >= cursorcostcap) {
+      if (cursorcost > cursorcostcap) {
         cursorcost = cursorcostcap;
       }
 
@@ -258,12 +305,9 @@
   // cursor brain
   async function cursorLoop() {
     while (true) {
-      for (let i = 0; i < 5; i++) {
-        count += cursors;
-        counts.textContent = count;
-        await wait(0.2);
-      }; 
-      await wait(1.8);
+      count += cursors;
+      counts.textContent = count;
+      await wait(0.2);
     };
   };
 
@@ -282,7 +326,7 @@
       handcost = Math.round(handcost * 1.25);
 
       // hand cost cap
-      if (handcost >= handcostcap) {
+      if (handcost > handcostcap) {
         handcost = handcostcap;
       }
 
@@ -307,7 +351,7 @@
       frostcost = Math.round(frostcost * 1.25);
 
       // frost cost cap
-      if (frostcost >= frostcostcap) {
+      if (frostcost > frostcostcap) {
         frostcost = frostcostcap;
       }
 
@@ -341,7 +385,7 @@
       fingers++
       fingercost = Math.round(fingercost * 1.2);
     
-      if (fingercost >= fingercostcap) {
+      if (fingercost > fingercostcap) {
         fingercost = fingercostcap;
       };
       
@@ -374,7 +418,7 @@
       censors++
       censorcost = Math.round(censorcost * 1.25)
       
-      if (censorcost >= censorcostcap) {
+      if (censorcost > censorcostcap) {
         censorcost = censorcostcap;
       };
       
@@ -397,7 +441,7 @@
       carpets++
       carpetcost = Math.round(carpetcost * 1.25);
       
-      if (carpetcost >= carpetcostcap) {
+      if (carpetcost > carpetcostcap) {
         carpetcost = carpetcostcap;
       };
       
@@ -430,7 +474,7 @@
       touchpads++
       touchpadcost = Math.round(touchpadcost * 1.2);
       
-      if (touchpadcost >= touchpadcostcap) {
+      if (touchpadcost > touchpadcostcap) {
         touchpadcost = touchpadcostcap;
       };
       
@@ -453,7 +497,7 @@
       pulsingpads++
       pulsingpadcost = Math.round(pulsingpadcost * 1.25);
       
-      if (pulsingpadcost >= pulsingpadcostcap) {
+      if (pulsingpadcost > pulsingpadcostcap) {
         pulsingpadcost = pulsingpadcostcap;
       };
       
@@ -486,7 +530,7 @@
       pulsepads++
       pulsepadcost = Math.round(pulsepadcost * 1.175);
       
-      if (pulsepadcost >= pulsepadcostcap) {
+      if (pulsepadcost > pulsepadcostcap) {
         pulsepadcost = pulsepadcostcap;
       };
       
@@ -495,8 +539,124 @@
       document.getElementById("pulsepadcost").textContent = pulsepadcost;
     } else {
       alert("not enough clicks!");
-    }
+    };
   };
+
+  document.getElementById("buyButton12").onclick = function() {
+    if (lazerpoints >= itemcap) {
+      alert("max lazer points reached!");
+      return;
+    };
+    
+    if (count >= lazerpointcost) {
+      count -= lazerpointcost;
+      lazerpoints++
+      lazerpointcost = Math.round(lazerpointcost * 1.15);
+      
+      if (lazerpointcost > lazerpointcostcap) {
+        lazerpointcost = lazerpointcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("lazerpoints").textContent = lazerpoints;
+      document.getElementById("lazerpointcost").textContent = lazerpointcost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+
+  async function LazerPointLoop() {
+    while (true) {
+      for (let i = 0; i < 12; i++) {
+        count += Math.round(lazerpoints * 12.5);
+        counts.textContent = count;
+        await wait(0.08);
+      }; 
+      await wait(0.54);
+    };
+  };
+
+  LazerPointLoop();
+
+  document.getElementById("buyButton13").onclick = function() {
+    if (forcepads >= itemcap) {
+      alert("max forse pads reached!");
+      return;
+    };
+    
+    if (count >= forcepadcost) {
+      count -= forcepadcost;
+      forcepads++
+      forcepadcost = Math.round(forcepadcost * 1.15);
+      
+      if (forcepadcost > forcepadcostcap) {
+        forcepadcost = forcepadcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("forcepads").textContent = forcepads;
+      document.getElementById("forcepadcost").textContent = forcepadcost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+
+  document.getElementById("buyButton14").onclick = function() {
+    if (energypads >= itemcap) {
+      alert("max energy pads reached!");
+      return;
+    };
+    
+    if (count >= energypadcost) {
+      count -= energypadcost;
+      energypads++
+      energypadcost = Math.round(energypadcost * 1.15);
+      
+      if (energypadcost > energypadcostcap) {
+        energypadcost = energypadcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("energypads").textContent = energypads;
+      document.getElementById("energypadcost").textContent = energypadcost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+
+  async function EnergyPadLoop() {
+    while (true) {
+        count += energypads * 250;
+        counts.textContent = count;
+        await wait(1);
+    };
+  };
+
+  EnergyPadLoop();
+
+  document.getElementById("buyButton15").onclick = function() {
+    if (censorpadpps >= itemcap) {
+      alert("max censor pads++ reached!");
+      return;
+    };
+    
+    if (count >= energypadcost) {
+      count -= censorpadppcost;
+      censorpadpps++
+      censorpadppcost = Math.round(censorpadppcost * 1.15);
+      
+      if (censorpadppcost > censorpadppcostcap) {
+        censorpadppcost = censorpadppcostcap;
+      };
+      
+      counts.textContent = count;
+      document.getElementById("censorpadpps").textContent = censorpadpps;
+      document.getElementById("censorpadppcost").textContent = censorpadppcost;
+    } else {
+      alert("not enough clicks!");
+    };
+  };
+
   </script>
 </body>
 </html>
