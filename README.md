@@ -2,10 +2,10 @@
 
 ## МОВИ
 
-[English](READMEs/README.en.md) |
-[한국어](READMEs/README.ko.md) |
-[日本語](READMEs/README.jp.md) |
-[Polski](READMEs/README.pl.md)
+[English](README.en.md) |
+[한국어](README.ko.md) |
+[日本語](README.jp.md) |
+[Polski](README.pl.md)
 
 ## ПРО ГРУ
 - Проста гра-клікер.
