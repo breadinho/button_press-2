@@ -15,7 +15,7 @@
 - The next update, these things will be added: more upgrades and balance changes.
 
 ## PLAY
-- You can play the WIP one right [HERE](https://breadinho.github.io/button_press-2/index.html)
+- You can play the WIP one right [HERE](https://breadinho/button_press-2/)
 - You can play the PC/Laptop/Tablet one [HERE](https://breadinho.github.io/button-press/)
 
 ## TIPS

@@ -17,7 +17,7 @@
 
 ## プレイ
 
-- 開発中のバージョンは[こちら](https://breadinho.github.io/button_press-2/index.html)からプレイできます。
+- 開発中のバージョンは[こちら](https://breadinho/button_press-2/)からプレイできます。
 - PC/ノートパソコン/タブレット版は[こちら](https://breadinho.github.io/button-press/)からプレイできます。
 
 ## ヒント

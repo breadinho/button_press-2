@@ -17,7 +17,7 @@
 
 ## GRAJ
 
-- W wersję, która jest jeszcze w fazie rozwoju, możesz zagrać [TUTAJ](https://breadinho.github.io/button_press-2/index.html).
+- W wersję, która jest jeszcze w fazie rozwoju, możesz zagrać [TUTAJ](https://breadinho/button_press-2/).
 - W wersję na PC/laptop/tablet możesz zagrać [TUTAJ](https://breadinho.github.io/button-press/).
 
 ## PORADY
