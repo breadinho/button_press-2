@@ -2,9 +2,9 @@
 
 ## LANGUAGES
 
-[Українська](README.ua.md) |
+[Українська](README.md) |
 [한국어](README.ko.md) |
-[日本語](README.ja.md) |
+[日本語](README.jp.md) |
 [Polski](README.pl.md)
 
 ## ABOUT
