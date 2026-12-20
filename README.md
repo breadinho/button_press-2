@@ -60,10 +60,10 @@
 - Fixed a bug where you can't buy anything.
 - Added more to the README.
 
-### V1.1.0.2
+### V1.1.0.2 hotfix
 - Fixed a bug where you can buy the censor pad+ with 125000 instead of 275000.
 
-### V1.1.0.3
+### V1.1.0.3 hotfix
 - Fixed a bug where the lazer point upgrades gives you 6 more clicks than needed.
 - Made the energy pad give 2 times less clicks but 2 times faster clicks (basically the same as before).
 
