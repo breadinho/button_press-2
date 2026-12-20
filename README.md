@@ -1,72 +1,83 @@
 # BUTTON PRESS 2
 
-## ABOUT
-- A simple clicker game.
-- Lots of upgrades.
-- This is a WIP game, it's still in works!
-- This game is meant for mobile players, for PC/Laptop/Tablet one is [HERE](https://breadinho.github.io/button-press/)
-- The next update, these things will be added: more upgrades and balance changes.
+## МОВИ
 
-## PLAY
-- You can play the WIP one right [HERE](https://breadinho.github.io/button_press-2/)
-- You can play the PC/Laptop/Tablet one [HERE](https://breadinho.github.io/button-press/)
+[English](README.en.md) |
+[한국어](README.ko.md) |
+[日本語](README.ja.md) |
+[Polski](README.pl.md)
 
-## TIPS
-1. Press the main big button to earn clicks.
-2. Buy upgrades to progress faster.
-3. Repeat (for now).
+## ПРО ГРУ
+- Проста гра-клікер.
+- Багато покращень.
+- Ця гра в розробці, тобто робота над нею ще досі триває!
+- Ця версія гри призначена для мобільних пристроїв. Версія для ПК/ноутбуків/планшетів знаходиться [ТУТ](https://breadinho.github.io/button-press/)
+- У наступному оновленні буде додано більше покращень та змінено баланс гри.
 
-## FEATURES
-- A button to click to earn **clicks**
-- Lots of upgrades to choose from (like: clicker, glove, pulse pad...)
-- More updates and fun in the future!
+## ГРАТИ
+- Грати у версію, що ще розробляється, можна [ТУТ](https://breadinho.github.io/button_press-2/)
+- Грати у версію для ПК/ноутбуків/планшетів можна [ТУТ](https://breadinho.github.io/button-press/)
 
-## CHANGELOG
+## ПОРАДИ
+1. Натискай велику головну кнопку, щоб заробляти кліки.
+2. Купуй покращення, щоб швидше просуватися.
+3. Повторюй (поки що).
+
+## МОЖЛИВОСТІ
+- Кнопка, натискання якої приносить **кліки**.
+- Великий вибір покращень (наприклад: CLICKER, GLOVE, PULSE PAD...)
+- Більше оновлень та розваг у майбутньому!
+
+## СПИСОК ОНОВЛЕНЬ
+
 ### V1
-- Took two weeks to make.
-- Added the main button, 11 upgrades, all bugs fixed, the release:
- 1. **CLICKER**, +1 click per second, cost: 15 clicks
- 2. **GLOVE**, +1 click per press, cost: 25 clicks
- 3. **CURSOR**, +5 clicks per second (as burst), cost: 75 clicks
- 4. **FROST**, +5 clicks per second, cost: 125 clicks
- 5. **HAND**, +5 clicks per press, cost: 125 clicks
- 6. **FINGER**, +10 clicks per second, cost: 250 clicks
- 7. **CENSOR**, +10 clicks per press, cost: 500 clicks
- 8. **CARPET**, +25 clicks per seconds, cost: 750 clicks
- 9. **TOUCH PAD**, +25 clicks per press, cost: 1250 clicks
- 10. **PULSING PAD**, +50 clicks per second, cost: 1750 clicks
- 11. **PULSE PAD**, +50 clicks per press, cost: 2500 clicks
+- На розробку пішло два тижні.
+- Додано головну кнопку, 11 покращень, усі помилки виправлено. Перший реліз:
+ 1. **CLICKER**, +1 клік за секунду, ціна: 15 кліків
+ 2. **GLOVE**, +1 клік за натискання, ціна: 25 кліків
+ 3. **CURSOR**, +5 кліків за секунду (штурмом), ціна: 75 кліків
+ 4. **FROST**, +5 кліків за секунду, ціна: 125 кліків
+ 5. **HAND**, +5 кліків за натискання, ціна: 125 кліків
+ 6. **FINGER**, +10 кліків за секунду, ціна: 250 кліків
+ 7. **CENSOR**, +10 кліків за натискання, ціна: 500 кліків
+ 8. **CARPET**, +25 кліків за секунду, ціна: 750 кліків
+ 9. **TOUCH PAD**, +25 кліків за натискання, ціна: 1250 кліків
+ 10. **PULSING PAD**, +50 кліків за секунду, ціна: 1750 кліків
+ 11. **PULSE PAD**, +50 кліків за натискання, ціна: 2500 кліків
 
 ### V1.1
-- Took two days to make.
-- Big update after the release.
-- Added 4 more upgrades:
- 12. **LAZER POINT**, +100 clicks per second (as burst), cost: 35000 clicks
- 13. **FORCE PAD**, +100 clicks per press, cost: 75000 clicks
- 14. **ENERGY PAD**, +250 clicks per second, cost: 125000 clicks
- 15. **CENSOR PAD+**, +250 clicks per press, cost: 275000 clicks
-- Balanced the costs of the items:
- 1. **GLOVE**, from 15 to 40 clicks
- 2. **CURSOR**, from 75 to 80 clicks
- 3. **HAND**, from 125 to 175 clicks
- 4. **CENSOR**, from 500 to 750 clicks
- 5. **CARPET**. from 750 to 1500 clicks
- 6. **TOUCH PAD**, from 1250 to 3750 clicks
- 7. **PULSING PAD**, from 1750 to 7500 clicks
- 8. **PULSE PAD**, from 2500 to 20000 clicks
-- Less lag.
+- На розробку пішло два дні.
+- Велике оновлення після релізу.
+- Додано ще 4 покращення:
+ 12. **LAZER POINT**, +100 кліків за секунду (штурмом), ціна: 35000 кліків
+ 13. **FORCE PAD**, +100 кліків за натискання, ціна: 75000 кліків
+ 14. **ENERGY PAD**, +250 кліків за секунду, ціна: 125000 кліків
+ 15. **CENSOR PAD+**, +250 кліків за натискання, ціна: 275000 кліків
+- Збалансовано ціни предметів:
+ 1. **GLOVE**, з 15 до 40 кліків
+ 2. **CURSOR**, з 75 до 80 кліків
+ 3. **HAND**, з 125 до 175 кліків
+ 4. **CENSOR**, з 500 до 750 кліків
+ 5. **CARPET**, з 750 до 1500 кліків
+ 6. **TOUCH PAD**, з 1250 до 3750 кліків
+ 7. **PULSING PAD**, з 1750 до 7500 кліків
+ 8. **PULSE PAD**, з 2500 до 20000 кліків
+- Зменшено лаги.
 
 ### V1.1.0.1
-- Fixed a bug where you can't buy anything.
-- Added more to the README.
+- Виправлено помилку, через яку не можна було нічого купити.
+- Додано більше інформації до README.
 
 ### V1.1.0.2 hotfix
-- Fixed a bug where you can buy the censor pad+ with 125000 instead of 275000.
+- Виправлено помилку, через яку CENSOR PAD+ можна було купити за 125000 замість 275000 кліків.
 
 ### V1.1.0.3 hotfix
-- Fixed a bug where the lazer point upgrades gives you 6 more clicks than needed.
-- Made the energy pad give 2 times less clicks but 2 times faster clicks (basically the same as before).
+- Виправлено помилку, через яку покращення LAZER POINT давало на 6 кліків більше, ніж потрібно.
+- ENERGY PAD тепер дає вдвічі менше кліків, але вдвічі швидше (фактично результат такий самий, як і раніше).
 
 ### V1.1.1.3
-- Added linear gradients to all buttons.
-- Split the game into HTML, CSS, and JS as separate files.
+- Додано лінійні градієнти до всіх кнопок.
+- Гру розділено на окремі файли HTML, CSS та JS.
+
+### V1.1.2.3
+- Додано переклади інших мов до README.md: Українська, Корейська, Японська, та Польська.
