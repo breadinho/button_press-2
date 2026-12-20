@@ -1,0 +1,64 @@
+{
+  "count": 0,
+  "itemcap": 100,
+
+  "clickers": 0,
+  "clickercost": 15,
+  "clickercostcap": 1500,
+
+  "gloves": 0,
+  "glovecost": 40,
+  "glovecostcap": 4000,
+
+  "cursors": 0,
+  "cursorcost": 80,
+  "cursorcostcap": 8000,
+
+  "hands": 0,
+  "handcost": 175,
+  "handcostcap": 12500,
+
+  "frost": 0,
+  "frostcost": 125,
+  "frostcostcap": 12500,
+
+  "fingers": 0,
+  "fingercost": 250,
+  "fingercostcap": 25000,
+
+  "censors": 0,
+  "censorcost": 750,
+  "censorcostcap": 75000,
+
+  "carpets": 0,
+  "carpetcost": 1500,
+  "carpetcostcap": 150000,
+
+  "touchpads": 0,
+  "touchpadcost": 3750,
+  "touchpadcostcap": 375000,
+
+  "pulsingpads": 0,
+  "pulsingpadcost": 7500,
+  "pulsingpadcostcap": 750000,
+
+  "pulsepads": 0,
+  "pulsepadcost": 20000,
+  "pulsepadcostcap": 2000000,
+
+  "lazerpoints": 0,
+  "lazerpointcost": 35000,
+  "lazerpointcostcap": 3500000,
+
+  "forcepads": 0,
+  "forcepadcost": 75000,
+  "forcepadcostcap": 7500000,
+
+  "energypads": 0,
+  "energypadcost": 125000,
+  "energypadcostcap": 12500000,
+
+  "censorpadpps": 0,
+  "censorpadppcost": 275000,
+  "censorpadppcostcap": 27500000
+}
