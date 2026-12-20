@@ -3,7 +3,7 @@
 ## 언어
 
 [English](README.en.md) |
-[Українська](README.md) |
+[Українська](../README.md) |
 [日本語](README.jp.md) |
 [Polski](README.pl.md)
 
